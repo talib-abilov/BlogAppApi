@@ -1,0 +1,17 @@
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.DAL.deps.json
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.DAL.runtimeconfig.json
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.DAL.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.DAL.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.Core.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\bin\Debug\net8.0\BlogApp.Core.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.AssemblyInfoInputs.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.AssemblyInfo.cs
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp..7F175FDC.Up2Date
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\refint\BlogApp.DAL.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\BlogApp.DAL.genruntimeconfig.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.DAL\obj\Debug\net8.0\ref\BlogApp.DAL.dll

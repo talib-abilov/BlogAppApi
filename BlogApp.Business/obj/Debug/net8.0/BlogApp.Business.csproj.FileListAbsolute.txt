@@ -1,0 +1,17 @@
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.Business.deps.json
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.Business.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.Business.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.Core.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.DAL.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.DAL.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\bin\Debug\net8.0\BlogApp.Core.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.csproj.AssemblyReference.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.AssemblyInfoInputs.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.AssemblyInfo.cs
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp..4ECBC8BD.Up2Date
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\refint\BlogApp.Business.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.pdb
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\ref\BlogApp.Business.dll
