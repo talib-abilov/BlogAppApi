@@ -2,6 +2,7 @@
 using BlogApp.Business.Helpers.Exceptions.Base;
 using BlogApp.Business.Helpers.Exceptions.Category;
 using BlogApp.Business.Services.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System.Reflection.Metadata.Ecma335;
@@ -9,6 +10,7 @@ using System.Security.Cryptography.Xml;
 
 namespace BlogApp.Presentation.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class CategoriesController : ControllerBase
@@ -58,7 +60,23 @@ namespace BlogApp.Presentation.Controllers
             }
             catch(Exception ex)
             {
-                return BadRequest();
+                if (ex is BaseException bexp)
+                {
+
+                    return StatusCode(bexp.StatusCode, new
+                    {
+                        StatusCode = bexp.StatusCode,
+                        Message = bexp.ErrorMessage
+                    });
+                }
+                else
+                {
+                    return BadRequest(new
+                    {
+                        StatusCode = StatusCodes.Status400BadRequest,
+                        Message = ex.Message
+                    });
+                }
             }
         }
         [HttpPost]

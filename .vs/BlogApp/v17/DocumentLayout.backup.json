@@ -3,64 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\asus\\source\\repos\\BlogApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\blogapp.presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\blogapp.presentation.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\migrations\\20260315212644_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\migrations\\20260315212644_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\services\\abstracts\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\services\\abstracts\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\businessserviceregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\businessserviceregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\helpers\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\helpers\\mapper\\usermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\helpers\\exceptions\\user\\userexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\helpers\\exceptions\\user\\userexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\helpers\\exceptions\\category\\categoryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\helpers\\exceptions\\category\\categoryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\dtos\\userdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\dtos\\userdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\configurations\\userconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\configurations\\userconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\context\\blogappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\context\\blogappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB213B73-7767-4C51-9381-33D64D72D78E}|BlogApp.Core\\BlogApp.Core.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.core\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB213B73-7767-4C51-9381-33D64D72D78E}|BlogApp.Core\\BlogApp.Core.csproj|solutionrelative:blogapp.core\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -71,24 +19,20 @@
       "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\services\\abstracts\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\repositories\\abstracts\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\repositories\\abstracts\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E989BD0-D32D-42F2-8914-EFCC8FEFAA59}|BlogApp.Presentation\\BlogApp.Presentation.csproj|solutionrelative:blogapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\repositories\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB213B73-7767-4C51-9381-33D64D72D78E}|BlogApp.Core\\BlogApp.Core.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.core\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB213B73-7767-4C51-9381-33D64D72D78E}|BlogApp.Core\\BlogApp.Core.csproj|solutionrelative:blogapp.core\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.dal\\migrations\\20260315203739_addisdeletedproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3F3A6A9D-570D-4E6E-BC47-F15D9DB98966}|BlogApp.DAL\\BlogApp.DAL.csproj|solutionrelative:blogapp.dal\\migrations\\20260315203739_addisdeletedproperty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|c:\\users\\asus\\source\\repos\\blogapp\\blogapp.business\\dtos\\userdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59325617-8429-44FA-95C5-654CEA3AF057}|BlogApp.Business\\BlogApp.Business.csproj|solutionrelative:blogapp.business\\dtos\\userdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -98,274 +42,111 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\appsettings.json",
-              "RelativeDocumentMoniker": "BlogApp.Presentation\\appsettings.json",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\appsettings.json",
-              "RelativeToolTip": "BlogApp.Presentation\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-16T09:53:45.158Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "BlogApp.Presentation.http",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\BlogApp.Presentation.http",
-              "RelativeDocumentMoniker": "BlogApp.Presentation\\BlogApp.Presentation.http",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\BlogApp.Presentation.http",
-              "RelativeToolTip": "BlogApp.Presentation\\BlogApp.Presentation.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-03-16T09:53:43.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BusinessServiceRegistrations.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\BusinessServiceRegistrations.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\BusinessServiceRegistrations.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\BusinessServiceRegistrations.cs",
-              "RelativeToolTip": "BlogApp.Business\\BusinessServiceRegistrations.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T22:05:08.654Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "BlogApp.Presentation\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "BlogApp.Presentation\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAjwBQAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:58:49.456Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "UserException.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Exceptions\\User\\UserException.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Helpers\\Exceptions\\User\\UserException.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Exceptions\\User\\UserException.cs",
-              "RelativeToolTip": "BlogApp.Business\\Helpers\\Exceptions\\User\\UserException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:50:09.339Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CategoryException.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Exceptions\\Category\\CategoryException.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Helpers\\Exceptions\\Category\\CategoryException.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Exceptions\\Category\\CategoryException.cs",
-              "RelativeToolTip": "BlogApp.Business\\Helpers\\Exceptions\\Category\\CategoryException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:49:46.208Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UserMapper.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Mapper\\UserMapper.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Helpers\\Mapper\\UserMapper.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Helpers\\Mapper\\UserMapper.cs",
-              "RelativeToolTip": "BlogApp.Business\\Helpers\\Mapper\\UserMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:47:32.678Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\UserService.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Abstracts\\UserService.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\UserService.cs",
-              "RelativeToolTip": "BlogApp.Business\\Services\\Abstracts\\UserService.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAUwCkAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:45:53.735Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
-              "RelativeToolTip": "BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:44:29.252Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\DTOs\\UserDTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\DTOs\\UserDTOs\\RegisterDto.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\DTOs\\UserDTOs\\RegisterDto.cs",
-              "RelativeToolTip": "BlogApp.Business\\DTOs\\UserDTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCEAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:29:23.151Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20260315212644_AddUserTable.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Migrations\\20260315212644_AddUserTable.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Migrations\\20260315212644_AddUserTable.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Migrations\\20260315212644_AddUserTable.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Migrations\\20260315212644_AddUserTable.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:26:45.015Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UserConfigurations.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Configurations\\UserConfigurations.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Configurations\\UserConfigurations.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Configurations\\UserConfigurations.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Configurations\\UserConfigurations.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:25:18.115Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Program.cs",
               "RelativeDocumentMoniker": "BlogApp.Presentation\\Program.cs",
               "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Program.cs",
               "RelativeToolTip": "BlogApp.Presentation\\Program.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAQwGcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:20:02.471Z"
+              "WhenOpened": "2026-03-22T14:04:02.142Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "BlogAppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Context\\BlogAppDbContext.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Context\\BlogAppDbContext.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Context\\BlogAppDbContext.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Context\\BlogAppDbContext.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:16:23.638Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AppUser.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Core\\Models\\AppUser.cs",
-              "RelativeDocumentMoniker": "BlogApp.Core\\Models\\AppUser.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Core\\Models\\AppUser.cs",
-              "RelativeToolTip": "BlogApp.Core\\Models\\AppUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:15:47.361Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "BlogApp.Presentation\\Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "BlogApp.Presentation\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:59:48.809Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 3,
               "Title": "CategoryService.cs",
               "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\CategoryService.cs",
               "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Abstracts\\CategoryService.cs",
               "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\CategoryService.cs",
               "RelativeToolTip": "BlogApp.Business\\Services\\Abstracts\\CategoryService.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAQwEEAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:54:00.001Z"
+              "WhenOpened": "2026-03-22T13:58:47.015Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ICategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Interfaces\\ICategoryService.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeToolTip": "BlogApp.Business\\Services\\Interfaces\\ICategoryService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "BlogApp.Presentation\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "BlogApp.Presentation\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAwAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:51:24.199Z"
+              "WhenOpened": "2026-03-22T13:55:46.232Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Repositories\\Abstracts\\Repository.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Repositories\\Abstracts\\Repository.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Repositories\\Abstracts\\Repository.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Repositories\\Abstracts\\Repository.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCQAAABWAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "BlogApp.Presentation\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "BlogApp.Presentation\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwC8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:38:46.546Z"
+              "WhenOpened": "2026-03-22T13:47:45.898Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Repositories\\Interfaces\\IRepository.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Repositories\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Repositories\\Interfaces\\IRepository.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Repositories\\Interfaces\\IRepository.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:38:20.68Z"
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "BlogApp.Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Presentation\\appsettings.json",
+              "RelativeToolTip": "BlogApp.Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-22T13:33:19.876Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "20260315203739_AddIsDeletedProperty.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Migrations\\20260315203739_AddIsDeletedProperty.cs",
-              "RelativeDocumentMoniker": "BlogApp.DAL\\Migrations\\20260315203739_AddIsDeletedProperty.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.DAL\\Migrations\\20260315203739_AddIsDeletedProperty.cs",
-              "RelativeToolTip": "BlogApp.DAL\\Migrations\\20260315203739_AddIsDeletedProperty.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\UserService.cs",
+              "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Abstracts\\UserService.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Abstracts\\UserService.cs",
+              "RelativeToolTip": "BlogApp.Business\\Services\\Abstracts\\UserService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwDkAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:37:39.487Z"
+              "WhenOpened": "2026-03-22T13:29:09.753Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Core\\Models\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "BlogApp.Core\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Core\\Models\\BaseEntity.cs",
-              "RelativeToolTip": "BlogApp.Core\\Models\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "BlogApp.Business\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T20:36:22.437Z"
+              "WhenOpened": "2026-03-22T13:28:37.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\DTOs\\UserDTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BlogApp.Business\\DTOs\\UserDTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\asus\\source\\repos\\BlogApp\\BlogApp.Business\\DTOs\\UserDTOs\\LoginDto.cs",
+              "RelativeToolTip": "BlogApp.Business\\DTOs\\UserDTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T13:23:55.176Z",
+              "EditorCaption": ""
             }
           ]
         }

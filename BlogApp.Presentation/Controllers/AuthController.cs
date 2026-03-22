@@ -17,7 +17,7 @@ namespace BlogApp.Presentation.Controllers
             _service = service;
         }
 
-        [HttpPost]
+        [HttpPost("[Action]")]
         public async Task<IActionResult> Register([FromForm]RegisterDto dto)
         {
             try
@@ -40,6 +40,33 @@ namespace BlogApp.Presentation.Controllers
                     return BadRequest(new
                     {
                         StatusCode=StatusCodes.Status400BadRequest,
+                        ErrorMessage = ex.Message
+                    });
+                }
+            }
+        }
+        [HttpPost("[Action]")]
+        public async Task<IActionResult> Login(LoginDto dto)
+        {
+            try
+            {
+                return Ok(await _service.Login(dto));
+            }
+            catch (Exception ex)
+            {
+                if (ex is BaseException bexp)
+                {
+                    return StatusCode(bexp.StatusCode, new
+                    {
+                        StatusCode = bexp.StatusCode,
+                        Message = bexp.Message
+                    });
+                }
+                else
+                {
+                    return BadRequest(new
+                    {
+                        StatusCode = StatusCodes.Status400BadRequest,
                         ErrorMessage = ex.Message
                     });
                 }

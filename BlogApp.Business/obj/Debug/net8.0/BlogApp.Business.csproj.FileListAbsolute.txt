@@ -15,3 +15,4 @@ C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Bus
 C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\refint\BlogApp.Business.dll
 C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.pdb
 C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\ref\BlogApp.Business.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Business\obj\Debug\net8.0\BlogApp.Business.sourcelink.json

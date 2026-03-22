@@ -159,3 +159,5 @@ C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\bin\Debug\net8.0\Microso
 C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
 C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
 C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\obj\Debug\net8.0\BlogApp.Presentation.sourcelink.json
+C:\Users\asus\source\repos\BlogApp\BlogApp.Presentation\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
